@@ -1,0 +1,24 @@
+# Visual Studio / .NET derleme çıktıları
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Ll]og/
+TestResults/
+*.log
+.vscode/
+.idea/
+
+# Yerel örnek küme ve kaydedilen yüzler (kişisel veri, depoya girmesin)
+Dataset/
+DetectedFaces/
+
+# Yayınlanmış tek dosya exe (GitHub'a gitmesin)
+Exe/
